@@ -1,790 +1,2249 @@
 {
   "language": "balochi",
-  "count": 98,
+  "count": 89,
+  "coverage": {
+    "license": 26,
+    "date": 89,
+    "tasks": 60,
+    "scripts": 1,
+    "publisher_metadata": 89,
+    "matching_paper_titles": 0
+  },
   "resources": [
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Ameer Ali",
+          "Maya Khemlani David"
+        ],
+        "doi": "10.1007/978-3-031-80752-7_4",
+        "venue": "Handbook on Endangered South Asian and Southeast Asian Languages",
+        "publisher": "Springer Nature Switzerland",
+        "publication_type": "book-chapter"
+      },
       "title": "Language Shift from Balochi to a Regional Language: Language Ideologies and the Symbolic Power of the Sindhi Language in Sindh, Pakistan",
       "url": "https://doi.org/10.1007/978-3-031-80752-7_4",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2025",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
-      "title": "The metalinguistic awareness of bilingual (Persian-Baluchi) and monolingual (Persian) learners of English\n                    language",
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Mehri Izadi",
+          "Nahid Yarahmadzehi"
+        ],
+        "doi": "10.1075/lab.16012.iza",
+        "venue": "Linguistic Approaches to Bilingualism",
+        "publisher": "John Benjamins Publishing Company",
+        "publication_type": "journal-article"
+      },
+      "title": "The metalinguistic awareness of bilingual (Persian-Baluchi) and monolingual (Persian) learners of English language",
       "url": "https://doi.org/10.1075/lab.16012.iza",
       "type": "paper",
       "evidence": "Language in title and relevant topic Baluchi",
       "date": "2018-09-27",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Carina Jahani"
+        ],
+        "doi": "10.1080/21520844.2013.831333",
+        "venue": "The Journal of the Middle East and Africa",
+        "publisher": "Informa UK Limited",
+        "publication_type": "journal-article"
+      },
       "title": "The Balochi Language and Languages in Iranian Balochistan",
       "url": "https://doi.org/10.1080/21520844.2013.831333",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2013-05",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "J. Elfenbein"
+        ],
+        "doi": "10.1111/j.1467-968x.1982.tb01195.x",
+        "venue": "Transactions of the Philological Society",
+        "publisher": "Wiley",
+        "publication_type": "journal-article"
+      },
       "title": "NOTES ON THE BALOCHI‐BRAHUI LINGUISTIC COMMENSALITY",
       "url": "https://doi.org/10.1111/j.1467-968x.1982.tb01195.x",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "1982-11",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Linguistics"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Brian Spooner"
+        ],
+        "doi": "10.1163/9789004217652_011",
+        "venue": "Language Policy and Language Conflict in Afghanistan and Its Neighbors",
+        "publisher": "BRILL",
+        "publication_type": "book-chapter"
+      },
       "title": "10. Balochi: Towards a Biography of the Language",
       "url": "https://doi.org/10.1163/9789004217652_011",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2012-01-01",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Elfenbein"
+        ],
+        "doi": "10.1163/9789004655799",
+        "publisher": "BRILL",
+        "publication_type": "monograph"
+      },
       "title": "Baluchi language",
       "url": "https://doi.org/10.1163/9789004655799",
       "type": "paper",
       "evidence": "Language in title and relevant topic Baluchi",
       "date": "1966-06-01",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Aizaz Ahmed",
+          "Muhammad Asim Khan",
+          "Mahwish Arif"
+        ],
+        "doi": "10.1177/13670069251335397",
+        "venue": "International Journal of Bilingualism",
+        "publisher": "SAGE Publications",
+        "publication_type": "journal-article"
+      },
       "title": "“You should speak Balochi; not Lasi”: A parental language policy for a bilingual child",
       "url": "https://doi.org/10.1177/13670069251335397",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2025-05-16",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Habib Borjian"
+        ],
+        "doi": "10.1556/aorient.67.2014.4.4",
+        "venue": "Acta Orientalia Academiae Scientiarum Hungaricae",
+        "publisher": "Akademiai Kiado Zrt.",
+        "publication_type": "journal-article"
+      },
       "title": "The Balochi dialect of the Korosh",
       "url": "https://doi.org/10.1556/aorient.67.2014.4.4",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2014-12",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Linguistics"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Shumaila Hussain",
+          "Sibghat Ullah Bazaib",
+          "Shahab Qadir",
+          "Shah Marjan",
+          "Muhammad Imran ghafoor",
+          "Paras Pervaiz"
+        ],
+        "doi": "10.21015/vtcs.v13i1.2081",
+        "venue": "VAWKUM Transactions on Computer Sciences",
+        "publisher": "VFAST Research Platform",
+        "publication_type": "journal-article"
+      },
       "title": "Sentiment Analysis of Balochi Text Using Deep Learning",
       "url": "https://doi.org/10.21015/vtcs.v13i1.2081",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2025-05-09",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Sentiment analysis"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Brian Spooner",
+          "J. H. Elfenbein"
+        ],
+        "doi": "10.2307/2798793",
+        "venue": "Man",
+        "publisher": "JSTOR",
+        "publication_type": "journal-article"
+      },
       "title": "The Baluchi Language: A Dialectology with Texts",
       "url": "https://doi.org/10.2307/2798793",
       "type": "paper",
       "evidence": "Language in title and relevant topic Baluchi",
       "date": "1967-09",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Linguistics"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Muhammad Hussain",
+          "Akhtar Aziz"
+        ],
+        "doi": "10.24200/jonus.vol5iss2pp152-169",
+        "venue": "Journal of Nusantara Studies (JONUS)",
+        "publisher": "SCI AND TECH UNIVERSAL INC",
+        "publication_type": "journal-article"
+      },
       "title": "CROSS-CULTURAL PRAGMATIC STUDY OF APOLOGY STRATEGIES IN BALOCHI WITH REFERENCE TO CHINESE LANGUAGE",
       "url": "https://doi.org/10.24200/jonus.vol5iss2pp152-169",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2020-06-25",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "J. Cheung"
+        ],
+        "doi": "10.29091/kratylos/2008/1/13",
+        "venue": "Kratylos",
+        "publisher": "Dr. Ludwig Reichert Verlag",
+        "publication_type": "journal-article"
+      },
       "title": "KORN, A.: Towards a Historical Grammar of Balochi. Studies in Balochi Historical Phonology and Vocabulary",
       "url": "https://doi.org/10.29091/kratylos/2008/1/13",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2008",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Linguistics"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
-      "title": "BALOCHI LANGUAGE AND ITS TURKISH LOANWORDS &amp; ELEMENTS",
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Doğan YÜCEL"
+        ],
+        "doi": "10.29228/tidsad.42213",
+        "venue": "The Journal of Turk-Islam World Social Studies",
+        "publisher": "ASOS Yayinevi",
+        "publication_type": "journal-article"
+      },
+      "title": "BALOCHI LANGUAGE AND ITS TURKISH LOANWORDS & ELEMENTS",
       "url": "https://doi.org/10.29228/tidsad.42213",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2020",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Sharan"
+        ],
+        "doi": "10.30537/sjcms.v7i2.1273",
+        "venue": "Sukkur IBA Journal of Computing and Mathematical Sciences",
+        "publisher": "Sukkur IBA University",
+        "publication_type": "journal-article"
+      },
       "title": "Prediction of Next Word in Balochi Language Using N-gram Model",
       "url": "https://doi.org/10.30537/sjcms.v7i2.1273",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2024-05-16",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "National Cancer Institute"
+        ],
+        "doi": "10.32388/ckmyg5",
+        "venue": "Definitions",
+        "publisher": "Qeios",
+        "publication_type": "reference-entry"
+      },
       "title": "Balochi Language",
       "url": "https://doi.org/10.32388/ckmyg5",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2020-02-02",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Muhammad Mazhar",
+          "Qinbo",
+          "Dil Nawaz Hakro",
+          "Abdul Majid"
+        ],
+        "doi": "10.32628/cseit241046",
+        "venue": "International Journal of Scientific Research in Computer Science, Engineering and Information Technology",
+        "publisher": "Technoscience Academy",
+        "publication_type": "journal-article"
+      },
       "title": "Optical Character Recognition of Balochi Script",
       "url": "https://doi.org/10.32628/cseit241046",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2024-07-14",
-      "license": null
+      "license": null,
+      "tasks": [
+        "OCR"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Muhammad Mazhar",
+          "Qinbo",
+          "Dil Nawaz Hakro",
+          "Mashooque Ali Mahar",
+          "Abdul Majid",
+          "Basit Ali"
+        ],
+        "doi": "10.32628/cseit2410461",
+        "venue": "International Journal of Scientific Research in Computer Science, Engineering and Information Technology",
+        "publisher": "Technoscience Academy",
+        "publication_type": "journal-article"
+      },
       "title": "Balochi Text Segmentation for Establishing Balochi OCR",
       "url": "https://doi.org/10.32628/cseit2410461",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2024-11-28",
-      "license": null
+      "license": null,
+      "tasks": [
+        "OCR"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Uppsala University",
+          "Carina Jahani"
+        ],
+        "doi": "10.33063/8vvg8862",
+        "publisher": "Acta Universitatis Upsaliensis",
+        "publication_type": "monograph"
+      },
       "title": "A Grammar of Modern Standard Balochi",
       "url": "https://doi.org/10.33063/8vvg8862",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2019-11-22",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Linguistics"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Agnes Korn"
+        ],
+        "doi": "10.4000/abstractairanica.53055",
+        "venue": "Abstracta Iranica",
+        "publisher": "OpenEdition",
+        "publication_type": "journal-article"
+      },
       "title": "Carina Jahani. A Grammar of Modern Standard Balochi",
       "url": "https://doi.org/10.4000/abstractairanica.53055",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2021",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Linguistics"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "doi": "10.47205/makhz.2023(4-iv)urdu-07",
+        "venue": "Makhz",
+        "publisher": "Orients Social Research Consultancy",
+        "publication_type": "journal-article"
+      },
       "title": "The Sulaimani Dialect of the Balochi Language: A Phonological Study",
       "url": "https://doi.org/10.47205/makhz.2023%284-iv%29urdu-07",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2023-12-31",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Linguistics"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "doi": "10.47205/makhz.2024(5-i)urdu-20",
+        "venue": "Makhz",
+        "publisher": "Orients Social Research Consultancy",
+        "publication_type": "journal-article"
+      },
       "title": "Similarities and Unique Homogeneity of Certain Letters of Brahui and Balochi Language",
       "url": "https://doi.org/10.47205/makhz.2024%285-i%29urdu-20",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2024-03-31",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Department of English, Panjgur Campus, University of Turbat, Pakistan",
+          "Safar Khan",
+          "Zahid Ali",
+          "Department of English Language and Linguistics, Faculty of Languages and Literature, Lasbela University of Agriculture, ",
+          "Dost Jan",
+          "Faculty of Languages and Literature, Lasbela University of Agriculture, Water and Marine Sciences, Uthal, Lasbela, Baloc"
+        ],
+        "doi": "10.52567/pjsr.v4i2.463",
+        "venue": "Pakistan Journal of Social Research",
+        "publisher": "Health Education Research Foundation (HERF)",
+        "publication_type": "journal-article"
+      },
       "title": "MORPHOLOGICAL PROPERTIES OF BALOCHI VERBS",
       "url": "https://doi.org/10.52567/pjsr.v4i2.463",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2022-06-30",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Linguistics"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Sami Ullah",
+          "Najma Imtiaz Ali",
+          "Shah Murad Chandio",
+          "Imtiaz Ali Brohi",
+          "Barkat Ali Laghari"
+        ],
+        "doi": "10.62019/abbdm.v4i1.111",
+        "venue": "The Asian Bulletin of Big Data Management",
+        "publisher": "Asian Academy of Business and Social Science Research",
+        "publication_type": "journal-article"
+      },
       "title": "Part-Of-Speech Tagging for Balochi Language: A Data driven application of Conditional Random Fields",
       "url": "https://doi.org/10.62019/abbdm.v4i1.111",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2024-03-18",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Muhammad Ameen Chhajro",
+          "Sohaib Raheem",
+          "Farhan Bashir Shaikh",
+          "Muhammad Hibatullah Channa",
+          "Fakhira Tabassum",
+          "Adnan Jahangir Panhwar"
+        ],
+        "doi": "10.63163/jpehss.v4i1.1260",
+        "venue": "Physical Education, Health and Social Sciences",
+        "publisher": "Wisdom Education & Research Hub",
+        "publication_type": "journal-article"
+      },
       "title": "Text Classification Performance Analysis through Machine Learning and Deep Learning on the Low-Resourced Balochi Language",
       "url": "https://doi.org/10.63163/jpehss.v4i1.1260",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-03-31",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Ayesha Abdul Majeed"
+        ],
+        "doi": "10.64169/dje.272",
+        "venue": "Dibon journal of education",
+        "publisher": "Dibon Publishing House",
+        "publication_type": "journal-article"
+      },
       "title": "Bridging the Policy-Practice Gap: A Qualitative Study on Balochi Language Implementation under the Single National Curriculum 2020",
       "url": "https://doi.org/10.64169/dje.272",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-09-27",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Hooras Subzal"
+        ],
+        "doi": "10.64169/djl.184",
+        "venue": "Dibon Journal of Languages",
+        "publisher": "Dibon Publishing House",
+        "publication_type": "journal-article"
+      },
       "title": "The Exocentric Compounds and Metaphorical Extensions in the Baluchi Language",
       "url": "https://doi.org/10.64169/djl.184",
       "type": "paper",
       "evidence": "Language in title and relevant topic Baluchi",
       "date": "2026-03-30",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
-      "title": "&lt;b&gt;Linguistic Links between Balochi and Urdu Language&lt;/b&gt;",
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Farzana Khadarzai",
+          "Dr. Kiran Dawood Butt"
+        ],
+        "doi": "10.66457/tashkeel.v1i1.8",
+        "venue": "Tashkeel",
+        "publisher": "University of Jhang",
+        "publication_type": "journal-article"
+      },
+      "title": "Linguistic Links between Balochi and Urdu Language",
       "url": "https://doi.org/10.66457/tashkeel.v1i1.8",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2023-12-28",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Linguistics"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Abdul Malik",
+          "Syed Muhammad Aziz Ali Naqvi",
+          "Furrakh Abbas"
+        ],
+        "doi": "10.71317/rjsa.004.03(s3).0926",
+        "venue": "Research Journal for Social Affairs",
+        "publisher": "Research Journals Online",
+        "publication_type": "journal-article"
+      },
       "title": "Newspapers as a Tool for Language Revival: The Case of Balochi in Pakistan’s Media Landscape",
       "url": "https://doi.org/10.71317/rjsa.004.03%28s3%29.0926",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-03-11",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "doi": "10.7176/jlll/83-06",
+        "venue": "Journal of Literature, Languages and Linguistics",
+        "publisher": "International Institute for Science, Technology and Education",
+        "publication_type": "journal-article"
+      },
       "title": "Linguistic Human Rights of Minorities and Language Policy: A Case Study of Balochi Language in Education in Lyari, Karachi, Pakistan",
       "url": "https://doi.org/10.7176/jlll/83-06",
       "type": "paper",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2021-11",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Linguistics"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "ahmedtariq9",
+        "description": "chat in balochi language",
+        "programming_language": "JavaScript",
+        "updated": "2026-11-19"
+      },
       "title": "balochi_chatbot",
       "url": "https://github.com/ahmedtariq9/balochi_chatbot",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-11-18",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "attabalochzamurani",
+        "description": "Balochi Quran translation audio (Sheikh Abdul Ghaffar Damrani)",
+        "updated": "2026-12-17"
+      },
       "title": "balochi-quran-audio",
       "url": "https://github.com/attabalochzamurani/balochi-quran-audio",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-10-26",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "aynkader",
+        "description": "An English-to-Balochi Latin parallel corpus of 33,000 sentences and grammar manual for machine translation training.",
+        "updated": "2026-12-13"
+      },
       "title": "Balochi-Latin-Corpus",
       "url": "https://github.com/aynkader/Balochi-Latin-Corpus",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-05-29",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "tasks": [],
+      "scripts": [
+        "Latin"
+      ],
+      "quality_flags": [],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "Bakhtawarrafiq",
+        "description": "A Balochi speech-to-text web application powered by a fine-tuned OpenAI Whisper Small model, built with Python and Streamlit",
+        "programming_language": "Python",
+        "updated": "2026-11-22"
+      },
       "title": "balochi-whisper",
       "url": "https://github.com/Bakhtawarrafiq/balochi-whisper",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-11-22",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "Bakhteyar-Dev",
+        "description": "A Balochi speech-to-text web application powered by a fine-tuned OpenAI Whisper Small model, built with Python and Streamlit",
+        "programming_language": "Python",
+        "updated": "2026-11-22"
+      },
       "title": "balochi-whisper",
       "url": "https://github.com/Bakhteyar-Dev/balochi-whisper",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-11-22",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "dornaser",
+        "description": "Balochi (Sarhaddi) dictionary app: Persian/English ↔ Balochi, offline-",
+        "programming_language": "TypeScript",
+        "updated": "2026-12-27"
+      },
       "title": "balochi-dictionary",
       "url": "https://github.com/dornaser/balochi-dictionary",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-12-14",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Lexicography"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "Maheenali4566",
+        "description": "Makrani Balochi Speech Recognition and Urdu Translation using Open-Source AI Models.",
+        "programming_language": "Jupyter Notebook",
+        "updated": "2026-12-06"
+      },
       "title": "balochi-speech-urdu",
       "url": "https://github.com/Maheenali4566/balochi-speech-urdu",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-12-06",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "mohammad-826",
+        "description": "English Speech-to-Balochi Speech Translation System using Whisper, mBART and OmniVoice.",
+        "programming_language": "JavaScript",
+        "updated": "2026-11-15"
+      },
       "title": "english-to-balochi-speech-translation",
       "url": "https://github.com/mohammad-826/english-to-balochi-speech-translation",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-11-15",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Translation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "s23bsds002-boop",
+        "description": "Balochi sentiment analysis with a trained Naive Baye model and Streamlit interface",
+        "updated": "2026-11-02"
+      },
       "title": "balochi-sentiment-nlp-streamlit",
       "url": "https://github.com/s23bsds002-boop/balochi-sentiment-nlp-streamlit",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-11-02",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Sentiment analysis"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "s23bsds002-boop",
+        "description": "Balochi sentiment analysis with a trained Naive Baye model and Streamlit interface",
+        "programming_language": "Python",
+        "updated": "2026-11-13"
+      },
       "title": "balochi-sentiment-streamlit",
       "url": "https://github.com/s23bsds002-boop/balochi-sentiment-streamlit",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-11-02",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Sentiment analysis"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "s23bsit002-beep",
+        "programming_language": "Python",
+        "updated": "2026-11-07"
+      },
       "title": "-Balochi-NLP-Studio",
       "url": "https://github.com/s23bsit002-beep/-Balochi-NLP-Studio",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-11-07",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "s24bsit044-crypto",
+        "description": "That is my semester project. NLP",
+        "programming_language": "Python",
+        "updated": "2026-11-26"
+      },
       "title": "Balochi_Dictonary_plus_translator",
       "url": "https://github.com/s24bsit044-crypto/Balochi_Dictonary_plus_translator",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-11-26",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Translation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "sbalochwrites-ops",
+        "description": "sk-balochi-ai-suite is a comprehensive software package designed for the Balochi language, integrating artificial intelligence capabilities to enhance language processing. It is tailored to support various applications, including translation, text analysis, and language learning, making it a valuable tool for users eng",
+        "programming_language": "TypeScript",
+        "updated": "2026-12-21"
+      },
       "title": "sk-balochi-ai-suite",
       "url": "https://github.com/sbalochwrites-ops/sk-balochi-ai-suite",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-11-02",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "shahmeer-90",
+        "description": "Balochi Speech-to-Text using fine-tuned XLS-R model and Streamlit.",
+        "programming_language": "Python",
+        "updated": "2026-11-25"
+      },
       "title": "balochi-speech-recognition",
       "url": "https://github.com/shahmeer-90/balochi-speech-recognition",
       "type": "software",
       "evidence": "Language in title and relevant topic Balochi",
       "date": "2026-11-14",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Ahmad990",
+        "updated": "2026-06-22"
+      },
       "title": "omni-asr-llm-7b-balochi-cv25FT",
       "url": "https://huggingface.co/Ahmad990/omni-asr-llm-7b-balochi-cv25FT",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-06-22",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition",
+        "Language modeling"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "AhmedRafiq",
+        "updated": "2026-11-14",
+        "pipeline": "text-to-speech",
+        "base_models": [
+          "adapter:k2-fsa/OmniVoice",
+          "k2-fsa/OmniVoice"
+        ]
+      },
       "title": "balochi-tts-omnivoice",
       "url": "https://huggingface.co/AhmedRafiq/balochi-tts-omnivoice",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-11-14",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech synthesis"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Aynkader",
+        "updated": "2026-07-11",
+        "pipeline": "text-to-speech",
+        "library": "transformers"
+      },
       "title": "Balochi-TTS-Three-Speakers",
       "url": "https://huggingface.co/Aynkader/Balochi-TTS-Three-Speakers",
       "type": "model",
       "evidence": "Publisher language tag bal",
       "date": "2026-07-11",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Speech synthesis"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Aynkader",
+        "updated": "2026-07-06"
+      },
       "title": "balochi-whisper-stt",
       "url": "https://huggingface.co/Aynkader/balochi-whisper-stt",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-07-05",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "bakhtawar123",
+        "updated": "2026-11-21"
+      },
       "title": "balochi-whisper-small-v3",
       "url": "https://huggingface.co/bakhtawar123/balochi-whisper-small-v3",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-11-21",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Bakhteyar",
+        "updated": "2026-09-26"
+      },
       "title": "balochi-whisper-small-v3",
       "url": "https://huggingface.co/Bakhteyar/balochi-whisper-small-v3",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-09-26",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Bakhteyar",
+        "updated": "2026-10-01"
+      },
       "title": "omnivoice-balochi_TTS_v1",
       "url": "https://huggingface.co/Bakhteyar/omnivoice-balochi_TTS_v1",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-10-01",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech synthesis"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "balochiml",
+        "updated": "2023-06-03"
+      },
       "title": "balochi-tokenizer",
       "url": "https://huggingface.co/balochiml/balochi-tokenizer",
       "type": "model",
       "evidence": "Publisher language tag bal",
       "date": "2023-06-03",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Tokenization"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
-      "title": "iana-bgp-parameters",
-      "url": "https://huggingface.co/datasets/agentdatafeed/iana-bgp-parameters",
-      "type": "dataset",
-      "evidence": "Publisher language tag bgp",
-      "date": "2026-12-29",
-      "license": "cc0-1.0"
-    },
-    {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Aynkader",
+        "updated": "2026-12-13",
+        "formats": [
+          "csv"
+        ],
+        "modalities": [
+          "document",
+          "text"
+        ],
+        "size_ranges": [
+          "10K<n<100K"
+        ]
+      },
       "title": "Balochi-dataset",
       "url": "https://huggingface.co/datasets/Aynkader/Balochi-dataset",
       "type": "dataset",
       "evidence": "Language and task Balochi",
       "date": "2026-05-29",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
-      "title": "bgbenchpress-public-bgp-archive",
-      "url": "https://huggingface.co/datasets/Fredddi43/bgbenchpress-public-bgp-archive",
-      "type": "dataset",
-      "evidence": "Publisher language tag bgp",
-      "date": "2026-10-19",
-      "license": null
-    },
-    {
-      "title": "adresses-modele-bal-1-3",
-      "url": "https://huggingface.co/datasets/french-open-data/adresses-modele-bal-1-3",
-      "type": "dataset",
-      "evidence": "Publisher language tag bal",
-      "date": "2025-11-21",
-      "license": null
-    },
-    {
-      "title": "bal-de-la-communaute-d-agglomeration-du-puy-en-velay",
-      "url": "https://huggingface.co/datasets/french-open-data/bal-de-la-communaute-d-agglomeration-du-puy-en-velay",
-      "type": "dataset",
-      "evidence": "Publisher language tag bal",
-      "date": "2025-11-21",
-      "license": null
-    },
-    {
-      "title": "base-adresse-locale-bal-communes-d-angers-loire-metropole",
-      "url": "https://huggingface.co/datasets/french-open-data/base-adresse-locale-bal-communes-d-angers-loire-metropole",
-      "type": "dataset",
-      "evidence": "Publisher language tag bal",
-      "date": "2025-11-21",
-      "license": null
-    },
-    {
-      "title": "base-adresse-locale-bal-de-la-commune-de-bobigny",
-      "url": "https://huggingface.co/datasets/french-open-data/base-adresse-locale-bal-de-la-commune-de-bobigny",
-      "type": "dataset",
-      "evidence": "Publisher language tag bal",
-      "date": "2025-11-21",
-      "license": null
-    },
-    {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "mainkilora",
+        "updated": "2026-02-07",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "question-answering",
+          "text-classification",
+          "token-classification",
+          "translation"
+        ]
+      },
       "title": "Balochi-Multilingual-dataset",
       "url": "https://huggingface.co/datasets/mainkilora/Balochi-Multilingual-dataset",
       "type": "dataset",
       "evidence": "Publisher language tag bal",
       "date": "2026-02-07",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "rashidiqra",
+        "updated": "2026-11-15",
+        "modalities": [
+          "text"
+        ]
+      },
       "title": "balochi-spelling-grammar-correction",
       "url": "https://huggingface.co/datasets/rashidiqra/balochi-spelling-grammar-correction",
       "type": "dataset",
       "evidence": "Publisher language tag bal",
       "date": "2026-11-15",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [
+        "Linguistics"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Salman95s",
+        "updated": "2024-12-19",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "question-answering",
+          "text-classification",
+          "token-classification",
+          "translation"
+        ]
+      },
       "title": "Balochi-Multilingual-dataset",
       "url": "https://huggingface.co/datasets/Salman95s/Balochi-Multilingual-dataset",
       "type": "dataset",
       "evidence": "Publisher language tag bal",
       "date": "2024-12-15",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "shayak111",
+        "updated": "2025-12-30",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "question-answering",
+          "text-classification",
+          "token-classification",
+          "translation"
+        ]
+      },
       "title": "Balochi-Multilingual-dataset",
       "url": "https://huggingface.co/datasets/shayak111/Balochi-Multilingual-dataset",
       "type": "dataset",
       "evidence": "Publisher language tag bal",
       "date": "2025-12-30",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "shayak111",
+        "updated": "2026-01-02"
+      },
       "title": "Balochi-Multilingual-dataset-version-2",
       "url": "https://huggingface.co/datasets/shayak111/Balochi-Multilingual-dataset-version-2",
       "type": "dataset",
       "evidence": "Language and task Balochi",
       "date": "2026-01-02",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Shoaibbaluch",
+        "updated": "2026-12-29",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "image",
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "10K<n<100K"
+        ],
+        "tasks": [
+          "automatic-speech-recognition",
+          "text-generation",
+          "translation"
+        ]
+      },
       "title": "zaanth-balochi-v1",
       "url": "https://huggingface.co/datasets/Shoaibbaluch/zaanth-balochi-v1",
       "type": "dataset",
       "evidence": "Publisher language tag bal",
       "date": "2026-12-16",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "subhan87",
+        "updated": "2026-09-04",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "question-answering",
+          "text-classification",
+          "token-classification",
+          "translation"
+        ]
+      },
       "title": "Balochi-Multilingual-dataset",
       "url": "https://huggingface.co/datasets/subhan87/Balochi-Multilingual-dataset",
       "type": "dataset",
       "evidence": "Publisher language tag bal",
       "date": "2026-09-04",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "umairjamali",
+        "updated": "2026-09-27",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "question-answering",
+          "text-generation"
+        ]
+      },
       "title": "balochi-instructions-1k",
       "url": "https://huggingface.co/datasets/umairjamali/balochi-instructions-1k",
       "type": "dataset",
       "evidence": "Publisher language tag bal",
       "date": "2026-09-27",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Zaanthai",
+        "updated": "2026-06-11",
+        "formats": [
+          "csv"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ]
+      },
       "title": "balochi-dictionary",
       "url": "https://huggingface.co/datasets/Zaanthai/balochi-dictionary",
       "type": "dataset",
       "evidence": "Publisher language tag bal",
       "date": "2026-06-11",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Lexicography"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
-      "title": "day0-bgp-peering-qwen2.5-3b-private",
-      "url": "https://huggingface.co/gmdl007/day0-bgp-peering-qwen2.5-3b-private",
-      "type": "model",
-      "evidence": "Publisher language tag bgp",
-      "date": "2026-11-24",
-      "license": "cc-by-nc-4.0"
-    },
-    {
-      "title": "day0-bgp-peering-r1-qwen2.5-3b-private",
-      "url": "https://huggingface.co/gmdl007/day0-bgp-peering-r1-qwen2.5-3b-private",
-      "type": "model",
-      "evidence": "Publisher language tag bgp",
-      "date": "2026-11-26",
-      "license": "cc-by-nc-4.0"
-    },
-    {
-      "title": "day0-bgp-peering-r2-qwen2.5-3b-private",
-      "url": "https://huggingface.co/gmdl007/day0-bgp-peering-r2-qwen2.5-3b-private",
-      "type": "model",
-      "evidence": "Publisher language tag bgp",
-      "date": "2026-11-26",
-      "license": "cc-by-nc-4.0"
-    },
-    {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "gulparamoosa",
+        "updated": "2026-11-07",
+        "pipeline": "text-generation",
+        "library": "transformers"
+      },
       "title": "balochi-gpt2",
       "url": "https://huggingface.co/gulparamoosa/balochi-gpt2",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-11-07",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "hafeez007",
+        "updated": "2026-06-07",
+        "pipeline": "text-generation",
+        "library": "sentencepiece"
+      },
       "title": "balochi-tokenizers",
       "url": "https://huggingface.co/hafeez007/balochi-tokenizers",
       "type": "model",
       "evidence": "Publisher language tag bal",
       "date": "2026-06-07",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "khadija123it",
+        "updated": "2026-11-07",
+        "pipeline": "text-classification",
+        "library": "transformers"
+      },
       "title": "balochi-bert",
       "url": "https://huggingface.co/khadija123it/balochi-bert",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-11-07",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text classification",
+        "Language modeling"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "khadija123it",
+        "updated": "2026-11-07",
+        "pipeline": "text-generation",
+        "library": "transformers"
+      },
       "title": "balochi-gpt",
       "url": "https://huggingface.co/khadija123it/balochi-gpt",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-11-07",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Language modeling",
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "khadija123it",
+        "updated": "2026-11-07",
+        "pipeline": "text-generation",
+        "library": "transformers"
+      },
       "title": "balochi-gpt2",
       "url": "https://huggingface.co/khadija123it/balochi-gpt2",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-11-07",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Muh340",
+        "updated": "2026-11-11"
+      },
       "title": "balochi-mms-tts-training",
       "url": "https://huggingface.co/Muh340/balochi-mms-tts-training",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-11-11",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech synthesis"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Muh340",
+        "updated": "2026-11-15",
+        "pipeline": "text-to-speech",
+        "base_models": [
+          "adapter:k2-fsa/OmniVoice",
+          "k2-fsa/OmniVoice"
+        ]
+      },
       "title": "balochi-tts-omnivoice",
       "url": "https://huggingface.co/Muh340/balochi-tts-omnivoice",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-11-14",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech synthesis"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Nawal42",
+        "updated": "2026-10-22",
+        "pipeline": "text-generation",
+        "library": "peft",
+        "base_models": [
+          "adapter:unsloth/gemma-4-E4B-it-unsloth-bnb-4bit",
+          "unsloth/gemma-4-E4B-it-unsloth-bnb-4bit"
+        ]
+      },
       "title": "balochi-ocr-lora",
       "url": "https://huggingface.co/Nawal42/balochi-ocr-lora",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-10-22",
-      "license": null
+      "license": null,
+      "tasks": [
+        "OCR",
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Nawal42",
+        "updated": "2026-10-25",
+        "pipeline": "image-text-to-text",
+        "library": "transformers",
+        "base_models": [
+          "finetune:unsloth/gemma-4-E4B-it-unsloth-bnb-4bit",
+          "unsloth/gemma-4-E4B-it-unsloth-bnb-4bit"
+        ]
+      },
       "title": "balochi-ocr-merged",
       "url": "https://huggingface.co/Nawal42/balochi-ocr-merged",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-10-25",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "OCR"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "OpenVoiceOS-Model-Exports",
+        "updated": "2026-11-16",
+        "pipeline": "text-to-speech",
+        "library": "phoonnx"
+      },
       "title": "vits-bcc_arab-mms-graphemes",
       "url": "https://huggingface.co/OpenVoiceOS-Model-Exports/vits-bcc_arab-mms-graphemes",
       "type": "model",
       "evidence": "Publisher language tag bcc",
       "date": "2026-11-16",
-      "license": "cc-by-nc-4.0"
+      "license": "cc-by-nc-4.0",
+      "tasks": [
+        "Speech synthesis"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "OpenVoiceOS-Model-Exports",
+        "updated": "2026-11-16",
+        "pipeline": "text-to-speech",
+        "library": "phoonnx"
+      },
       "title": "vits-bcc_latn-mms-graphemes",
       "url": "https://huggingface.co/OpenVoiceOS-Model-Exports/vits-bcc_latn-mms-graphemes",
       "type": "model",
       "evidence": "Publisher language tag bcc",
       "date": "2026-11-16",
-      "license": "cc-by-nc-4.0"
+      "license": "cc-by-nc-4.0",
+      "tasks": [
+        "Speech synthesis"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "rashidiqra",
+        "updated": "2026-11-08",
+        "pipeline": "text-generation",
+        "library": "transformers"
+      },
       "title": "gpt2-balochi",
       "url": "https://huggingface.co/rashidiqra/gpt2-balochi",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-11-08",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "sajida12",
+        "updated": "2026-11-14",
+        "pipeline": "text-generation",
+        "library": "transformers"
+      },
       "title": "gpt2-balochi",
       "url": "https://huggingface.co/sajida12/gpt2-balochi",
       "type": "model",
       "evidence": "Publisher language tag bal",
       "date": "2026-11-14",
-      "license": "mit"
+      "license": "mit",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "shah-bakhsh",
+        "updated": "2026-06-13"
+      },
       "title": "balochi-ocr-trocr",
       "url": "https://huggingface.co/shah-bakhsh/balochi-ocr-trocr",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-06-12",
-      "license": null
+      "license": null,
+      "tasks": [
+        "OCR"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "shah-bakhsh",
+        "updated": "2026-07-30",
+        "pipeline": "token-classification"
+      },
       "title": "balochi-pos-tagger",
       "url": "https://huggingface.co/shah-bakhsh/balochi-pos-tagger",
       "type": "model",
       "evidence": "Publisher language tag bal",
       "date": "2026-07-30",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "shah-bakhsh",
+        "updated": "2026-08-03",
+        "pipeline": "token-classification"
+      },
       "title": "balochi-pos-tagger-v1",
       "url": "https://huggingface.co/shah-bakhsh/balochi-pos-tagger-v1",
       "type": "model",
       "evidence": "Publisher language tag bal",
       "date": "2026-07-31",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "shah-bakhsh",
+        "updated": "2026-08-04"
+      },
       "title": "balochi-tokenizer",
       "url": "https://huggingface.co/shah-bakhsh/balochi-tokenizer",
       "type": "model",
       "evidence": "Publisher language tag bal",
       "date": "2026-08-04",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Tokenization"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "shahMeer2002",
+        "updated": "2026-12-08"
+      },
       "title": "balochi-xlsr-asr",
       "url": "https://huggingface.co/shahMeer2002/balochi-xlsr-asr",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-11-14",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "shehzadkhalid04",
+        "updated": "2026-08-19",
+        "library": "transformers"
+      },
       "title": "balochi-gemma4-e2b-ocr",
       "url": "https://huggingface.co/shehzadkhalid04/balochi-gemma4-e2b-ocr",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-08-18",
-      "license": null
+      "license": null,
+      "tasks": [
+        "OCR"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "shehzadkhalid04",
+        "updated": "2026-07-06",
+        "pipeline": "automatic-speech-recognition",
+        "library": "peft",
+        "base_models": [
+          "adapter:openai/whisper-medium",
+          "openai/whisper-medium"
+        ]
+      },
       "title": "balochi-whisper-medium",
       "url": "https://huggingface.co/shehzadkhalid04/balochi-whisper-medium",
       "type": "model",
       "evidence": "Publisher language tag bal",
       "date": "2026-07-06",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "shehzadkhalid04",
+        "updated": "2026-06-16",
+        "pipeline": "text-generation",
+        "library": "peft",
+        "base_models": [
+          "adapter:google/paligemma-3b-pt-224",
+          "google/paligemma-3b-pt-224"
+        ]
+      },
       "title": "paligemma-balochi-ocr",
       "url": "https://huggingface.co/shehzadkhalid04/paligemma-balochi-ocr",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-06-16",
-      "license": null
+      "license": null,
+      "tasks": [
+        "OCR",
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Shoaibbaluch",
+        "updated": "2025-05-26"
+      },
       "title": "balochi-translation-model",
       "url": "https://huggingface.co/Shoaibbaluch/balochi-translation-model",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2025-05-26",
-      "license": "mit"
+      "license": "mit",
+      "tasks": [
+        "Translation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Soho77",
+        "updated": "2026-11-20",
+        "pipeline": "text-generation",
+        "library": "transformers"
+      },
       "title": "gpt2-balochi-generation",
       "url": "https://huggingface.co/Soho77/gpt2-balochi-generation",
       "type": "model",
       "evidence": "Publisher language tag bal",
       "date": "2026-11-19",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Soho77",
+        "updated": "2026-11-19",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "finetune:openai-community/gpt2",
+          "openai-community/gpt2"
+        ]
+      },
       "title": "gpt2-balochi-results",
       "url": "https://huggingface.co/Soho77/gpt2-balochi-results",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-11-19",
-      "license": "mit"
+      "license": "mit",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "StAr1e",
+        "updated": "2026-08-14",
+        "pipeline": "text-classification"
+      },
       "title": "balochi-parser",
       "url": "https://huggingface.co/StAr1e/balochi-parser",
       "type": "model",
       "evidence": "Publisher language tag bal",
       "date": "2026-08-14",
-      "license": "mit"
+      "license": "mit",
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "TBOGamer22",
+        "updated": "2026-09-16",
+        "pipeline": "other",
+        "library": "nemo"
+      },
       "title": "nemo-balochi-g2p-conformer",
       "url": "https://huggingface.co/TBOGamer22/nemo-balochi-g2p-conformer",
       "type": "model",
       "evidence": "Publisher language tag bal",
       "date": "2026-08-30",
-      "license": "mit"
+      "license": "mit",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "umairjamali",
+        "updated": "2026-09-27",
+        "pipeline": "text-generation",
+        "base_models": [
+          "Qwen/Qwen2.5-7B-Instruct",
+          "adapter:Qwen/Qwen2.5-7B-Instruct"
+        ]
+      },
       "title": "balochi-qwen-2.5-7b-instruct",
       "url": "https://huggingface.co/umairjamali/balochi-qwen-2.5-7b-instruct",
       "type": "model",
       "evidence": "Publisher language tag bal",
       "date": "2026-09-27",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "umairjamali",
+        "updated": "2026-09-26"
+      },
       "title": "balochi-whisper-small-v3",
       "url": "https://huggingface.co/umairjamali/balochi-whisper-small-v3",
       "type": "model",
       "evidence": "Language and task Balochi",
       "date": "2026-09-26",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     }
   ]
 }
